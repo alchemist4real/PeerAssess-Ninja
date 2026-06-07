@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PeerAssess Ninja",
+  "version": "1.1",
+  "description": "Ekstensi khusus untuk mengisi evaluasi Peer Assessment (Nama, NIM, Kelompok) beserta nilainya secara magis dalam 1 klik.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Buka PeerAssess Ninja"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://docs.google.com/forms/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

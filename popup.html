@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <style>
+      body {
+        width: 300px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: 16px;
+        background-color: #f8f9fa;
+        color: #333;
+      }
+      h2 {
+        font-size: 16px;
+        margin-top: 0;
+        color: #5746e3;
+        text-align: center;
+      }
+      p {
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 16px;
+        text-align: center;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: none;
+        border-radius: 6px;
+        background-color: #5746e3;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        transition: background-color 0.2s;
+      }
+      button:hover {
+        background-color: #4537b8;
+      }
+      .btn-secondary {
+        background-color: #ea4335;
+      }
+      .btn-secondary:hover {
+        background-color: #c5221f;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #0f9d58;
+        text-align: center;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Auto-Fill Peer Assessment</h2>
+    <p>Gunakan tombol di bawah ini saat halaman Google Form sudah terbuka.</p>
+    
+    <button id="btnMagic" style="background-color: #ea4335; font-size: 14px; padding: 12px;">🌟 MAGIC FILL SEMUA (1 KLIK) 🌟</button>
+    <hr style="margin: 15px 0; border: 0; border-top: 1px solid #ddd;">
+    <button id="btnFillStudents" style="background-color: #34a853;">Isi Identitasku & 10 Anggota</button>
+    <button id="btnFillScore">Beri Nilai Acak (3 atau 4)</button>
+    
+    <div id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
